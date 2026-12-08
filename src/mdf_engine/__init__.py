@@ -1,5 +1,13 @@
 """Open-Core Multimodal Document & Fiscal Audit Engine."""
 
+from mdf_engine.evals import (
+    DegradationProfile,
+    DegradedDocEvalSuite,
+    EvalCaseOutcome,
+    EvalCaseSpec,
+    EvalSuiteReport,
+    generate_degraded_eval_dataset,
+)
 from mdf_engine.fiscal import (
     DECIMAL_SCALE,
     MAX_ABS_DECIMAL,
@@ -84,9 +92,14 @@ __all__ = [
     "BoundingBox",
     "ClamdSocketScanner",
     "ClientPathShield",
+    "DegradationProfile",
+    "DegradedDocEvalSuite",
     "DeterministicFixtureOcr",
     "DocumentBombError",
     "DocumentType",
+    "EvalCaseOutcome",
+    "EvalCaseSpec",
+    "EvalSuiteReport",
     "ExifGpsStripper",
     "ExtractedFiscalDocument",
     "FieldEvidenceSpan",
@@ -130,6 +143,7 @@ __all__ = [
     "VisionRouterAdapter",
     "XmlPdfReconciliationResult",
     "compute_nfe_mod11_check_digit",
+    "generate_degraded_eval_dataset",
     "to_fiscal_decimal",
     "to_optional_fiscal_decimal",
     "validate_nfe_access_key",
