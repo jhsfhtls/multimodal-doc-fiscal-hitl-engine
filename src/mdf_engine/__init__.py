@@ -60,6 +60,7 @@ from mdf_engine.perception import (
     VisionRouteConfig,
     VisionRouterAdapter,
 )
+from mdf_engine.sdk import IngestOutcome, MultimodalFiscalEngine
 from mdf_engine.shield import (
     AntivirusRejectedError,
     AntivirusScanner,
@@ -117,10 +118,12 @@ __all__ = [
     "HitlStatus",
     "HitlTask",
     "HitlTaskNotFoundError",
+    "IngestOutcome",
     "IngestionSanitizer",
     "LegibilityFlag",
     "MagicByteGuard",
     "MimeSpoofingDetectedError",
+    "MultimodalFiscalEngine",
     "NoOpAntivirusScanner",
     "OcrTextBlock",
     "ParsedAccessKey",
