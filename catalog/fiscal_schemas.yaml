@@ -1,0 +1,51 @@
+version: "1.0"
+monetary_tolerance: "0.0000"
+decimal_scale: 4
+rounding_mode: "ROUND_HALF_EVEN"
+
+min_confidence_thresholds:
+  monetary: 0.92
+  fiscal_key: 0.95
+  tax_id: 0.92
+  descriptive: 0.85
+
+document_types:
+  danfe_nfe:
+    required_fields:
+      - access_key_44
+      - invoice_number
+      - series
+      - issuer_cnpj
+      - recipient_cnpj
+      - issue_date
+      - items
+      - subtotal_items
+      - invoice_total
+    mod11_access_key: true
+    suframa_zfm_fields:
+      - icms_desonerado
+      - ipi_isento
+      - pin_protocol
+      - internment_deadline_days
+  nfse:
+    required_fields:
+      - service_number
+      - verification_code
+      - provider_cnpj
+      - taker_cnpj
+      - service_amount
+      - iss_amount
+  boleto:
+    required_fields:
+      - digitable_line
+      - barcode
+      - beneficiary_cnpj
+      - due_date
+      - face_value
+  contract:
+    required_fields:
+      - contract_id
+      - contractor_tax_id
+      - contracted_tax_id
+      - total_value
+      - effective_date
